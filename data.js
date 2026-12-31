@@ -1,10 +1,10 @@
 // Sirf yahi file edit karein. Jo cheez nahi chahiye usay "" ya [] kar dein.
 const portfolioData = {
   name: "Malik Khuram",
-  roles: ["Video Editor"],
-  tagline: "I edit videos for small businesses and creators.",
+  roles: ["Video Editor", "Graphic Designer"],
+  tagline: "I edit videos and design graphics for small businesses and creators.",
   profileImage: "images/profile.png",
-  about: "I’m Malik Khuram, a video editor from Sheikhupura, Pakistan, with 3 years of experience. I work with small businesses, brands and content creators who want their videos to look professional and hold people’s attention. My work includes ads, reels, brand videos and YouTube content. I start by understanding your message and your audience, then shape the footage around them with clean cuts, smooth pacing, clear captions and balanced sound. I keep communication simple, take your feedback seriously and deliver on time.",
+  about: "I’m Malik Khuram, a video editor and graphic designer from Sheikhupura, Pakistan. I have 3 years of video editing experience, and I work with small businesses, brands and content creators who want to look professional online. I edit ads, reels, brand videos and YouTube content, and I design social media posts, thumbnails, logos and banners. I start by understanding your message and your audience, then create videos and designs that are clear, eye-catching and true to your brand. I keep communication simple, take your feedback seriously and deliver on time.",
 
   info: {
     City: "Sheikhupura, Pakistan",
@@ -15,7 +15,8 @@ const portfolioData = {
   },
 
   services: [
-    { title: "Video editing", text: "Complete editing for ads, reels, brand promos and YouTube videos. Send me your raw footage and I’ll turn it into a finished video: choosing the best moments, cutting out the extra parts, and adding captions, transitions, music, colour correction and clean sound. Each video is prepared in the right size for its platform, whether that’s Instagram, Facebook, TikTok or YouTube." }
+    { title: "Video editing", text: "Complete editing for ads, reels, brand promos and YouTube videos. Send me your raw footage and I’ll turn it into a finished video: choosing the best moments, cutting out the extra parts, and adding captions, transitions, music, colour correction and clean sound. Each video is prepared in the right size for its platform, whether that’s Instagram, Facebook, TikTok or YouTube." },
+    { title: "Graphic design", text: "Designs that give your business a clear, consistent look: social media posts, YouTube thumbnails, logos, banners, posters and ad creatives. Tell me about your brand and what you need the design to do, and I’ll take care of the layout, colours and text, then refine it with your feedback. You’ll get final files sized for where you plan to use them." }
   ],
 
   // Jo tool aap use nahi karte usay list se hata dein
@@ -30,6 +31,12 @@ const portfolioData = {
     "Captions & Subtitles",
     "Colour Correction",
     "Sound Editing",
+    // Graphic design
+    "Social Media Posts",
+    "Thumbnail Design",
+    "Logo Design",
+    "Banners & Posters",
+    "Ad Creatives",
     // Tools
     "Premiere Pro",
     "CapCut"
@@ -42,7 +49,7 @@ const portfolioData = {
 
   // Misaal: { title: "Degree ka naam", place: "College ka naam", year: "2020 – 2024" }
   education: [
-    { title: "BS English", place: "Govt. Post Graduate College, Sheikhupura", year: "2018 – 2022" }
+    { title: "BS in Arts", place: "Govt. Post Graduate College, Sheikhupura", year: "2022 – 2026" }
   ],
 
   // link mein certificate ki image ya PDF ka path dein
@@ -53,7 +60,44 @@ const portfolioData = {
     Facebook: "",
     Instagram: "",
     Fiverr: "https://www.fiverr.com/users/khuram_malik37/",
-    Upwork: "https://www.upwork.com/freelancers/~015f553eb628523017",
+    YouTube: "",
     WhatsApp: "https://wa.me/923295529228"
   }
 };
+
+// ===== About ke baad 2 buttons: View Portfolio aur Hire Me =====
+// Hire Me ka link upar links > Fiverr se aata hai.
+window.addEventListener("load", function () {
+  const find = (ids) => ids.map((id) => document.getElementById(id)).find(Boolean);
+  const about = find(["about", "about-me", "aboutMe", "about-section"]);
+  if (!about || document.getElementById("about-buttons")) return;
+
+  const box = document.createElement("div");
+  box.id = "about-buttons";
+  box.style.cssText = "display:flex;flex-wrap:wrap;gap:12px;justify-content:center;grid-column:1/-1;flex-basis:100%;margin-top:28px;";
+
+  const addButton = (text, css) => {
+    const a = document.createElement("a");
+    a.textContent = text;
+    a.style.cssText = "display:inline-block;padding:12px 26px;border-radius:8px;font-weight:600;text-decoration:none;" + css;
+    box.appendChild(a);
+    return a;
+  };
+
+  const view = addButton("View Portfolio", "border:2px solid currentColor;color:inherit;");
+  view.href = "#projects";
+  view.addEventListener("click", function (e) {
+    const target = find(["projects", "portfolio", "work", "project"]);
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView({ behavior: "smooth" });
+  });
+
+  const hire = addButton("Hire Me", "border:2px solid #15803d;background:#15803d;color:#ffffff;");
+  hire.href = portfolioData.links.Fiverr;
+  hire.target = "_blank";
+  hire.rel = "noopener";
+
+  // Agar About ke andar .container ho to buttons usi mein lagte hain
+  (about.querySelector(".container") || about).appendChild(box);
+});
