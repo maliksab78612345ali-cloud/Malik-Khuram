@@ -4,7 +4,7 @@ const portfolioData = {
   roles: ["Video Editor"],
   tagline: "I edit videos for small businesses and creators.",
   profileImage: "images/profile.png",
-  about: "I’m a video editor from Sheikhupura with 3 years of experience. I help businesses and creators look good online with engaging, well-edited videos. I focus on clean cuts, clear communication and timely delivery.",
+  about: "I’m Malik Khuram, a video editor from Sheikhupura, Pakistan, with 3 years of experience. I work with small businesses, brands and content creators who want their videos to look professional and hold people’s attention. My work includes ads, reels, brand videos and YouTube content. I start by understanding your message and your audience, then shape the footage around them with clean cuts, smooth pacing, clear captions and balanced sound. I keep communication simple, take your feedback seriously and deliver on time.",
 
   info: {
     City: "Sheikhupura, Pakistan",
@@ -15,11 +15,25 @@ const portfolioData = {
   },
 
   services: [
-    { title: "Video editing", text: "Reels, promos and YouTube videos with clean cuts, captions, colour and sound." }
+    { title: "Video editing", text: "Complete editing for ads, reels, brand promos and YouTube videos. Send me your raw footage and I’ll turn it into a finished video: choosing the best moments, cutting out the extra parts, and adding captions, transitions, music, colour correction and clean sound. Each video is prepared in the right size for its platform, whether that’s Instagram, Facebook, TikTok or YouTube." }
   ],
 
-  // Apne software bhi likh sakte hain, misaal: ["Video Editing", "Premiere Pro", "CapCut"]
-  skills: ["Video Editing"],
+  // Jo tool aap use nahi karte usay list se hata dein
+  skills: [
+    // Video editing
+    "Video Ads",
+    "Instagram Reels",
+    "Brand Reels",
+    "Promo Videos",
+    "YouTube Videos",
+    "YouTube Shorts",
+    "Captions & Subtitles",
+    "Colour Correction",
+    "Sound Editing",
+    // Tools
+    "Premiere Pro",
+    "CapCut"
+  ],
 
   // category se filter buttons khud bante hain
   // Apna project add karne ke liye neeche wali line [ ] ke andar likhein (shuru ke // hata kar):
@@ -27,7 +41,9 @@ const portfolioData = {
   projects: [],
 
   // Misaal: { title: "Degree ka naam", place: "College ka naam", year: "2020 – 2024" }
-  education: [],
+  education: [
+    { title: "BS in Arts", place: "Govt. Post Graduate College, Sheikhupura", year: "2022 – 2026" }
+  ],
 
   // link mein certificate ki image ya PDF ka path dein
   // Misaal: { title: "Course ka naam", place: "Institute ka naam", year: "2024", link: "" }
@@ -36,7 +52,7 @@ const portfolioData = {
   links: {
     Facebook: "",
     Instagram: "",
-    Fiverr: "https://www.fiverr.com/users/khuram_malik37",
+    Fiverr: "https://www.fiverr.com/users/khuram_malik37/",
     YouTube: "",
     WhatsApp: "https://wa.me/923295529228"
   }
