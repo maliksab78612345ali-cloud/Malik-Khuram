@@ -42,7 +42,7 @@ const portfolioData = {
 
   // Misaal: { title: "Degree ka naam", place: "College ka naam", year: "2020 – 2024" }
   education: [
-    { title: "BS in Arts", place: "Govt. Post Graduate College, Sheikhupura", year: "2022 – 2026" }
+    { title: "BS English", place: "Govt. Post Graduate College, Sheikhupura", year: "2018 – 2022" }
   ],
 
   // link mein certificate ki image ya PDF ka path dein
