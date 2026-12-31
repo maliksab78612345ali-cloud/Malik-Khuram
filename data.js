@@ -49,7 +49,7 @@ const portfolioData = {
 
   // Misaal: { title: "Degree ka naam", place: "College ka naam", year: "2020 – 2024" }
   education: [
-    { title: "BS in Arts", place: "Govt. Post Graduate College, Sheikhupura", year: "2022 – 2026" }
+    { title: "MA English", place: "Govt. Post Graduate College, Sheikhupura", year: "2018 – 2022" }
   ],
 
   // link mein certificate ki image ya PDF ka path dein
@@ -60,7 +60,7 @@ const portfolioData = {
     Facebook: "",
     Instagram: "",
     Fiverr: "https://www.fiverr.com/users/khuram_malik37/",
-    YouTube: "",
+    Upwork: "https://www.upwork.com/freelancers/~015f553eb628523017",
     WhatsApp: "https://wa.me/923295529228"
   }
 };
