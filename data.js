@@ -36,7 +36,7 @@ const portfolioData = {
   links: {
     Facebook: "",
     Instagram: "",
-    Fiverr: "",
+    Fiverr: "https://www.fiverr.com/users/khuram_malik37",
     YouTube: "",
     WhatsApp: "https://wa.me/923295529228"
   }
