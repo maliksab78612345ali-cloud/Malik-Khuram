@@ -53,7 +53,7 @@ const portfolioData = {
     Facebook: "",
     Instagram: "",
     Fiverr: "https://www.fiverr.com/users/khuram_malik37/",
-    YouTube: "",
+    Upwork: "https://www.upwork.com/freelancers/~015f553eb628523017",
     WhatsApp: "https://wa.me/923295529228"
   }
 };
